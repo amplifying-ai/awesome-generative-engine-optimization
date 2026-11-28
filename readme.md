@@ -329,6 +329,7 @@ Agencies offering dedicated generative engine optimization services:
 - [First Page Sage](https://firstpagesage.com/) - Top-rated GEO agency serving Salesforce, Logitech. Specializes in B2B SaaS, medtech, manufacturing.
 - [Growth Plays](https://www.growthplays.com/) - Data-driven GEO and content strategies.
 - [Ignite Visibility](https://ignitevisibility.com/) - Full-service digital marketing with GEO capabilities.
+- [Ignored by AI](https://ignoredby.ai) - Shows whether ChatGPT, Claude and Gemini name a local business when customers ask for a provider, and improves that in fixed, one-off steps.
 - [iPullRank](https://ipullrank.com/) - Enterprise-focused. Semantic optimization, conversational search, scalable information architecture for LLM parsing.
 - [Obility](https://www.obilityb2b.com/) - B2B marketing focus with GEO integration.
 - [Omniscient Digital](https://beomniscient.com/) - Helps websites become trusted sources cited by LLMs. Integrated SEO+GEO approach.
