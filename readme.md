@@ -103,6 +103,8 @@ Major SEO platforms that have added AI search optimization capabilities:
 
 ### Utilities & Generators
 
+- [Anonymous Analysts](https://anonymousanalysts.com/) - Free public-page checker for crawler access, readable content, service facts and published agent interfaces, with evidence-linked findings and practical guides.
+
 #### Open Source Data / Evals
 - [AI Product Bench](https://github.com/amplifying-ai/ai-product-bench) - Benchmark for AI product visibility.
 - [GEO/AEO Tracker](https://github.com/danishashko/geo-aeo-tracker) - Open-source, local-first AI visibility dashboard. Track brand mentions across ChatGPT, Perplexity, Gemini, Copilot, Google AI Overview, and Grok. BYOK, self-hosted, $0/month, with visibility scoring, citation analysis, and competitor battlecards.
