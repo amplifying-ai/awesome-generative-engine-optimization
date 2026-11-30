@@ -236,6 +236,7 @@ McKinsey projects agentic commerce will reach $3-5 trillion by 2030. Major playe
 - [GEO Weekly](https://www.linkedin.com/newsletters/geo-weekly-7284936478098464769/) - Weekly newsletter covering GEO trends, tools, and strategies.
 - [SEO for AI Newsletter](https://www.seoforai.io/newsletter) - Focused coverage of AI search optimization developments.
 - [The AI SEO Brief](https://theaiseobrief.com/) - Curated AI SEO news and insights delivered weekly.
+- [AI Search Signals Newsletter](https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7500000358623166464) - LinkedIn newsletter covering how AI search engines retrieve, rank, cite, and recommend sources.
 
 ### Blogs to Follow
 
@@ -271,6 +272,7 @@ McKinsey projects agentic commerce will reach $3-5 trillion by 2030. Major playe
 - [r/GEO_ai](https://www.reddit.com/r/GEO_ai/) - Subreddit dedicated to Generative Engine Optimization discussions.
 - [GEO LinkedIn Groups](https://www.linkedin.com/groups/) - Search for "Generative Engine Optimization" or "AI SEO" groups for professional discussions.
 - [GEO Conference Community](https://www.geo-conference.com/) - Community around the dedicated GEO conference.
+- [The GEO Community](https://thegeocommunity.com/) - Community for GEO practitioners with guided learning paths, technical guides, and AI search experiments.
 
 ### Platforms for Building AI Visibility
 
