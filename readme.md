@@ -106,7 +106,7 @@ Major SEO platforms that have added AI search optimization capabilities:
 #### Open Source Data / Evals
 - [AI Product Bench](https://github.com/amplifying-ai/ai-product-bench) - Benchmark for AI product visibility.
 - [GEO/AEO Tracker](https://github.com/danishashko/geo-aeo-tracker) - Open-source, local-first AI visibility dashboard. Track brand mentions across ChatGPT, Perplexity, Gemini, Copilot, Google AI Overview, and Grok. BYOK, self-hosted, $0/month, with visibility scoring, citation analysis, and competitor battlecards.
-- [AI Visibility Check](https://github.com/ralihachev/grizzly-skills/tree/main/skills/ai-visibility-check) - Open-source, standard-library Python check (also packaged as an agent skill) of whether AI search and training crawlers can read a site: robots.txt per bot for 17 crawlers, firewall test by user agent, text without JavaScript, sitemap, JSON-LD and llms.txt.
+- [AI Visibility Check](https://github.com/ralihachev/grizzly-skills/tree/main/skills/ai-visibility-check) - Free, source-available, standard-library Python check (also packaged as an agent skill) of whether AI search and training crawlers can read a site: robots.txt per bot for 17 crawlers, firewall test by user agent, text without JavaScript, sitemap, JSON-LD and llms.txt.
 
 #### llms.txt Generators
 - [Apify Generator](https://apify.com/jakub.kopecky/llmstxt-generator) - Scraping-based generator.
