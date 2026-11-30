@@ -106,6 +106,7 @@ Major SEO platforms that have added AI search optimization capabilities:
 #### Open Source Data / Evals
 - [AI Product Bench](https://github.com/amplifying-ai/ai-product-bench) - Benchmark for AI product visibility.
 - [GEO/AEO Tracker](https://github.com/danishashko/geo-aeo-tracker) - Open-source, local-first AI visibility dashboard. Track brand mentions across ChatGPT, Perplexity, Gemini, Copilot, Google AI Overview, and Grok. BYOK, self-hosted, $0/month, with visibility scoring, citation analysis, and competitor battlecards.
+- [AI Visibility Check](https://github.com/ralihachev/grizzly-skills/tree/main/skills/ai-visibility-check) - Free, source-available, standard-library Python check (also packaged as an agent skill) of whether AI search and training crawlers can read a site: robots.txt per bot for 17 crawlers, firewall test by user agent, text without JavaScript, sitemap, JSON-LD and llms.txt.
 
 #### llms.txt Generators
 - [Apify Generator](https://apify.com/jakub.kopecky/llmstxt-generator) - Scraping-based generator.
@@ -168,6 +169,7 @@ Major SEO platforms that have added AI search optimization capabilities:
 - [The Rise of AI Crawlers](https://vercel.com/blog/the-rise-of-the-ai-crawler) - Analysis of 1.3B crawler requests.
 - [How OpenAI Crawls Websites](https://www.withdaydream.com/library/how-openai-crawls-and-indexes-your-website) - Technical breakdown.
 - [AI Crawlers Can't Execute JavaScript](https://prerender.io/blog/how-to-optimize-your-website-for-ai-crawlers/) - Critical limitation analysis.
+- [Is Cloudflare Blocking ChatGPT and Perplexity?](https://www.grizzlytemplates.com/blog/is-cloudflare-blocking-chatgpt-and-perplexity) - How to tell a firewall that blocks AI crawlers by name from one that only stops imitations, using Googlebot and Bingbot requests as controls; covers Cloudflare's 2026 Search/Training/Agent settings.
 
 ### Structured Data
 
