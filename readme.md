@@ -106,6 +106,7 @@ Major SEO platforms that have added AI search optimization capabilities:
 #### Open Source Data / Evals
 - [AI Product Bench](https://github.com/amplifying-ai/ai-product-bench) - Benchmark for AI product visibility.
 - [GEO/AEO Tracker](https://github.com/danishashko/geo-aeo-tracker) - Open-source, local-first AI visibility dashboard. Track brand mentions across ChatGPT, Perplexity, Gemini, Copilot, Google AI Overview, and Grok. BYOK, self-hosted, $0/month, with visibility scoring, citation analysis, and competitor battlecards.
+- [GeoPulse Studio](https://github.com/sylvia-ccc/geopulse-studio) - MIT-licensed, self-hostable Next.js + SQLite workspace for AI-crawler permission audits (`robots.txt`, `/llms.txt`, HTML readability, Schema.org JSON-LD), tailored remediation snippets, before/after score deltas, and white-label client audit reports. Free no-login demo at [geo.workagentpro.com/audit](https://geo.workagentpro.com/audit?lang=en).
 
 #### llms.txt Generators
 - [Apify Generator](https://apify.com/jakub.kopecky/llmstxt-generator) - Scraping-based generator.
