@@ -111,6 +111,7 @@ Major SEO platforms that have added AI search optimization capabilities:
 - [Apify Generator](https://apify.com/jakub.kopecky/llmstxt-generator) - Scraping-based generator.
 - [llmstxtgenerator.org](https://llmstxtgenerator.org/) - Web-based generator.
 - [WordLift Generator](https://wordlift.io/generate-llms-txt/) - WordPress integration.
+- [hackerdb llms.txt generator](https://hackerdb-agents.derrickb.workers.dev/tools/llms-txt-generator) - Free in-browser generator for a valid llms.txt; paired with a [validator](https://hackerdb-agents.derrickb.workers.dev/tools/llms-txt-validator) that checks the proposed format (H1, summary, link sections, absolute URLs).
 
 
 
