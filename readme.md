@@ -53,6 +53,7 @@
 - [Integrate GEO with SEO](https://searchengineland.com/integrate-geo-seo-453351) - Strategies for unified traditional and AI search optimization.
 - [10-Step Guide to GEO](https://www.superlines.io/articles/generative-engine-optimization-geo-guide-2025) - Systematic approach to implementing GEO.
 - [LLMO: 10 Ways to Work Your Brand Into AI Answers](https://ahrefs.com/blog/llm-optimization/) - Practical tactics for improving AI citations.
+- [AI Search (GEO) Engineering Audits](https://growthvector.io/guides/ai-search-geo-engineering-audits) - Technical guide to auditing OAI-SearchBot, Claude-SearchBot, PerplexityBot, SSR vs JS rendering, and Cloudflare WAF bot rules.
 
 ## Case Studies
 
