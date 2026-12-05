@@ -152,6 +152,7 @@ Major SEO platforms that have added AI search optimization capabilities:
 - [LLMs.txt Technical Deep Dive](https://towardsdatascience.com/llms-txt-414d5121bcb3/) - Protocol analysis.
 - [The Value of llms.txt: Hype or Real?](https://www.mintlify.com/blog/the-value-of-llms-txt-hype-or-real) - Critical analysis of adoption drivers and barriers.
 - [Google A2A Protocol](https://developers.google.com/search/docs/crawling-indexing/a2a-protocol) - Google's Author-to-AI protocol includes llms.txt support.
+- [What llms.txt is and whether you need one](https://wordofagent.app/llms-txt) - Plain-language guide with crawler visit counts from a real site and a free check.
 
 #### Adoption & Directories
 - [LLMS.txt Adoption Research Report 2025](https://www.rankability.com/data/llms-txt-adoption/) - Updated monthly tracking showing 784+ websites implementing llms.txt/llms-full.txt (0.3% of top 1,000 websites as of June 2025).
