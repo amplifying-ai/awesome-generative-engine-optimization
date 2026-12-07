@@ -74,6 +74,7 @@ Purpose-built platforms for AI search optimization, monitoring, and brand visibi
 
 - [AthenaHQ](https://www.athenahq.ai/) - Y Combinator-backed. Founded by ex-Google Search and DeepMind leaders. Unified GEO scoring. Claims 70+ customers with 10× AI traffic increases.
 - [Bluefish AI](https://bluefishai.com/) - $5M funded. Specializes in brand safety and source attribution. "Source graph" showing how Wikipedia, forums, PDFs influence outputs. AI ad campaigns.
+- [CitePeel](https://citepeel.com/?utm_source=github&utm_medium=amplifying_awesome_geo&utm_campaign=citepeel_v3) - Deterministic no-JS GEO auditor, `/llms.txt` specification validator, off-site consensus scanner (Wikidata/HN/GitHub), and remote Streamable HTTP MCP server (`https://citepeel.com/mcp`) backed by 6-dimension teardowns of 50 AI-cited commercial pages.
 - [GeckoCheck](https://geckocheck.com/) - Platform that helps merchants and brands optimize visibility, dominate AIsearch results, and deliver answers to billions of daily shoppers.
 - [GenRank](https://genrank.io/) - Timeline visualization and competitor benchmarking for AI visibility trends.
 - [Geoptie](https://geoptie.com/) - Helps you optimize your content for AI search engines and track your performance across multiple platforms.
