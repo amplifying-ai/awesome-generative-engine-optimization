@@ -336,6 +336,7 @@ Agencies offering dedicated generative engine optimization services:
 - [Siege Media](https://www.siegemedia.com/) - Content-focused GEO with comprehensive optimization strategies.
 - [Victorious](https://victorious.com/) - Award-winning for technical precision. Structured content, rich snippets, prompt-based optimizations.
 - [WebFX](https://www.webfx.com/) - Full-service with proprietary OmniSEO™ platform. Tracks client/competitor performance across AI-driven search.
+- [Zentastone](https://zentastone.com/services) - Technical SEO, content, and GEO services for cross-border ecommerce, connecting search visibility to conversion and measurement.
 
 #### Agency Directories & Reviews
 
