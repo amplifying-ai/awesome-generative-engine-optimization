@@ -151,6 +151,7 @@ Major SEO platforms that have added AI search optimization capabilities:
 - [What Is llms.txt?](https://ahrefs.com/blog/what-is-llms-txt/) - Ahrefs implementation guide.
 - [LLMs.txt Technical Deep Dive](https://towardsdatascience.com/llms-txt-414d5121bcb3/) - Protocol analysis.
 - [The Value of llms.txt: Hype or Real?](https://www.mintlify.com/blog/the-value-of-llms-txt-hype-or-real) - Critical analysis of adoption drivers and barriers.
+- [llms.txt in Every Language](https://www.lionrapid.com/guides/llms-txt-multilingual) - What goes in an llms.txt, how it differs from robots.txt and sitemaps, and how to serve one per language on a multilingual site.
 - [Google A2A Protocol](https://developers.google.com/search/docs/crawling-indexing/a2a-protocol) - Google's Author-to-AI protocol includes llms.txt support.
 
 #### Adoption & Directories
@@ -168,6 +169,7 @@ Major SEO platforms that have added AI search optimization capabilities:
 - [The Rise of AI Crawlers](https://vercel.com/blog/the-rise-of-the-ai-crawler) - Analysis of 1.3B crawler requests.
 - [How OpenAI Crawls Websites](https://www.withdaydream.com/library/how-openai-crawls-and-indexes-your-website) - Technical breakdown.
 - [AI Crawlers Can't Execute JavaScript](https://prerender.io/blog/how-to-optimize-your-website-for-ai-crawlers/) - Critical limitation analysis.
+- [Do AI Crawlers Render JavaScript?](https://www.lionrapid.com/guides/ai-crawlers-javascript) - What GPTBot, ClaudeBot and PerplexityBot read on a translated site, how to check yours with curl, and how to serve every language to AI search.
 
 ### Structured Data
 
