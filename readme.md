@@ -168,9 +168,8 @@ Major SEO platforms that have added AI search optimization capabilities:
 - [AI Crawler User Agents List](https://momenticmarketing.com/blog/ai-search-crawlers-bots) - Comprehensive list updated monthly.
 - [The Rise of AI Crawlers](https://vercel.com/blog/the-rise-of-the-ai-crawler) - Analysis of 1.3B crawler requests.
 - [How OpenAI Crawls Websites](https://www.withdaydream.com/library/how-openai-crawls-and-indexes-your-website) - Technical breakdown.
-- [AI Crawlers Can't Execute JavaScript](https://prerender.io/blog/how-to-optimize-your-website-for-ai-crawlers/)
+- [AI Crawlers Can't Execute JavaScript](https://prerender.io/blog/how-to-optimize-your-website-for-ai-crawlers/) - Critical limitation analysis.
 - [Do AI Crawlers Render JavaScript?](https://www.lionrapid.com/guides/ai-crawlers-javascript) - What GPTBot, ClaudeBot and PerplexityBot read on a translated site, how to check yours with curl, and how to serve every language to AI search.
-- Critical limitation analysis.
 
 ### Structured Data
 
