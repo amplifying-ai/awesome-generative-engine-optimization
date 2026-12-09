@@ -112,6 +112,10 @@ Major SEO platforms that have added AI search optimization capabilities:
 - [llmstxtgenerator.org](https://llmstxtgenerator.org/) - Web-based generator.
 - [WordLift Generator](https://wordlift.io/generate-llms-txt/) - WordPress integration.
 
+#### Checkers & Validators
+- [GEO Content Checker](https://faisalshah.in/tools/citation-friendly-paragraph-checker/) - Free, browser-based. Scores each paragraph on eight rule-based signals for standing alone as a quotable passage.
+- [llms.txt Validator](https://faisalshah.in/tools/llms-txt-structure-validator/) - Free, browser-based. Checks an llms.txt file against the format, lists errors by line and offers a repaired version.
+
 
 
 ## Research & Papers
