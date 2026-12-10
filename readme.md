@@ -226,6 +226,7 @@ McKinsey projects agentic commerce will reach $3-5 trillion by 2030. Major playe
 - [Guide to LLM Tracking Tools](https://nicklafferty.com/blog/llm-tracking-tools/) - Comprehensive platform comparison and evaluation criteria.
 - [LLM Tracking Tools Overview](https://nightwatch.io/blog/llm-tracking-tools/) - Feature comparison across major tracking platforms.
 - [AI Search Visibility Tools Directory](https://www.rankability.com/blog/best-ai-search-visibility-tracking-tools/) - Comprehensive directory of tracking tools.
+- [AI Referrer List](https://github.com/bediseopro/ai-referrer-list) - Open-source (MIT) list of AI assistant referrer hostnames with a ready-made GA4 custom channel regex, GTM variable, Looker Studio formula and BigQuery query for measuring ChatGPT, Perplexity, Gemini, Claude and Copilot referral traffic.
 
 
 
