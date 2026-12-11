@@ -89,6 +89,7 @@ Purpose-built platforms for AI search optimization, monitoring, and brand visibi
 - [ZipTie](https://ziptie.ai/) - Brand visibility monitoring across generative AI platforms with detailed breakdowns.
 - [Knowatoa](https://knowatoa.com/) - AI search analytics platform tracking brand mentions across ChatGPT, Claude, and Perplexity.
 - [Daydream](https://www.withdaydream.com/) - AI visibility optimization platform with focus on content discoverability.
+- [Citebrio](https://citebrio.com/) - Tracks brand mentions in ChatGPT, Perplexity, Gemini and Google AI Mode, with at least 10 answers per question and engine and a 95% margin of error on every figure.
 
 ### Enterprise SEO Platforms with GEO Features
 
