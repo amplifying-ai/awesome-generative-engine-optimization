@@ -112,6 +112,10 @@ Major SEO platforms that have added AI search optimization capabilities:
 - [llmstxtgenerator.org](https://llmstxtgenerator.org/) - Web-based generator.
 - [WordLift Generator](https://wordlift.io/generate-llms-txt/) - WordPress integration.
 
+#### AI Crawler Tools
+
+- [AI Crawler Diagnostic Tool](https://tools.thecitedbrand.com/ai-crawler-diagnostic-tool/) - Free, no-signup diagnostic that checks whether GPTBot, ClaudeBot, PerplexityBot and 17 other AI crawlers can reach a page, visiting it live as each bot to catch firewall blocks, plus robots.txt, 
+
 
 
 ## Research & Papers
