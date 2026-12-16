@@ -89,6 +89,7 @@ Purpose-built platforms for AI search optimization, monitoring, and brand visibi
 - [ZipTie](https://ziptie.ai/) - Brand visibility monitoring across generative AI platforms with detailed breakdowns.
 - [Knowatoa](https://knowatoa.com/) - AI search analytics platform tracking brand mentions across ChatGPT, Claude, and Perplexity.
 - [Daydream](https://www.withdaydream.com/) - AI visibility optimization platform with focus on content discoverability.
+-  [Citvara](https://citvara.com) - Open-source visibility agent for Web3: asks ChatGPT, Claude, Gemini & Perplexity about your project, measures mentions vs competitors, scores it 0-100 and generates llms.txt / JSON-LD / robots.txt fixes. MIT licensed, free check. ([GitHub](https://github.com/citvara/citvara))
 
 ### Enterprise SEO Platforms with GEO Features
 
