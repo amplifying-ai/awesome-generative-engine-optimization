@@ -79,6 +79,7 @@ Purpose-built platforms for AI search optimization, monitoring, and brand visibi
 - [Geoptie](https://geoptie.com/) - Helps you optimize your content for AI search engines and track your performance across multiple platforms.
 - [Goodie](https://higoodie.com/) - Leading AI-native GEO platform founded by experts from major tech companies. Comprehensive suite of GEO optimization and monitoring tools.
 - [GEOmetrics](https://trygeometrics.com/) - Hallucination detection and fixing for improved AI citation accuracy.
+- [LLM Monster](https://llmmonster.com/) - Site audit and AI visibility platform checking 500+ technical SEO/GEO factors and live buyer answers across ChatGPT, Perplexity, Gemini, Claude, Google AI Overviews, and Google AI Mode, plus free WebMCP Agent Check and GSC GenAI ZIP Viewer.
 - [Otterly.AI](https://otterly.ai/) - Focused on link citation analysis for Google AI Overview and Perplexity. Timeline tracking and competitive benchmarking.
 - [Peasy](https://peasy.so/) - Specialized crawl audits and technical analysis for AI search engine visibility.
 - [Peec.ai](https://peec.ai/) - AI search visibility platform with competitive analysis and optimization recommendations.
@@ -106,6 +107,7 @@ Major SEO platforms that have added AI search optimization capabilities:
 #### Open Source Data / Evals
 - [AI Product Bench](https://github.com/amplifying-ai/ai-product-bench) - Benchmark for AI product visibility.
 - [GEO/AEO Tracker](https://github.com/danishashko/geo-aeo-tracker) - Open-source, local-first AI visibility dashboard. Track brand mentions across ChatGPT, Perplexity, Gemini, Copilot, Google AI Overview, and Grok. BYOK, self-hosted, $0/month, with visibility scoring, citation analysis, and competitor battlecards.
+- [State of AI Recommendations Index Dataset](https://github.com/amosWeiskopf/state-of-ai-recommendations-dataset) - Open CC BY 4.0 empirical dataset covering 10,128 real AI answers, 43,696 citations across 6 assistants (93.9% third-party citations with Wilson 95% confidence intervals), and 57 engine-day drift observations. Live study at [LLM Monster](https://llmmonster.com/index/).
 
 #### llms.txt Generators
 - [Apify Generator](https://apify.com/jakub.kopecky/llmstxt-generator) - Scraping-based generator.
