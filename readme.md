@@ -89,6 +89,7 @@ Purpose-built platforms for AI search optimization, monitoring, and brand visibi
 - [ZipTie](https://ziptie.ai/) - Brand visibility monitoring across generative AI platforms with detailed breakdowns.
 - [Knowatoa](https://knowatoa.com/) - AI search analytics platform tracking brand mentions across ChatGPT, Claude, and Perplexity.
 - [Daydream](https://www.withdaydream.com/) - AI visibility optimization platform with focus on content discoverability.
+- [DeepMetric](https://deepmetric.com.br/) - Brazilian platform that tracks brand mentions and cited sources in ChatGPT, Gemini, Google AI Mode and Google AI Overview, in Portuguese. Remote MCP server for agencies.
 
 ### Enterprise SEO Platforms with GEO Features
 
@@ -318,6 +319,7 @@ These platforms are frequently cited by AI engines - building presence here impr
 - [Google December 2025 Core Update Analysis](https://www.gsqi.com/marketing-blog/google-december-2025-broad-core-update-analysis-findings/) - 18-day rollout (Dec 11-29, 2025) with significant AI-driven content ranking shifts.
 - [How Google Search is Changing - January 2026](https://www.digitalthirdcoast.com/blog/ai-mode-use-trends) - Navigational AI Overviews grew from <1% to >10% in 2025; ads alongside AI Overviews rose from ~3% to ~40%.
 - [Our Approach to Advertising and Expanding Access](https://openai.com/index/our-approach-to-advertising-and-expanding-access/) - OpenAI's January 2026 announcement of advertising in ChatGPT. Ads are separate from answers, don't influence responses, and conversations remain private from advertisers.
+- [AI Answers in Brazil Study](https://deepmetric.com.br/estudo-respostas-de-ia-no-brasil) - DeepMetric, December 2026. 15,051 answers from ChatGPT, Gemini, Google AI Mode and AI Overview on 107 brands and 620 questions in Brazil, with method and an aggregated CSV.
 
 ### GEO Service Providers
 
