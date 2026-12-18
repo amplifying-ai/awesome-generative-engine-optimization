@@ -89,7 +89,7 @@ Purpose-built platforms for AI search optimization, monitoring, and brand visibi
 - [ZipTie](https://ziptie.ai/) - Brand visibility monitoring across generative AI platforms with detailed breakdowns.
 - [Knowatoa](https://knowatoa.com/) - AI search analytics platform tracking brand mentions across ChatGPT, Claude, and Perplexity.
 - [Daydream](https://www.withdaydream.com/) - AI visibility optimization platform with focus on content discoverability.
-- [Relevant.ai](https://www.gorelevant.ai/) - AI visibility platform built on repeated sampling: asks each buyer question many times, in many phrasings, across ChatGPT, Gemini, Perplexity, Claude, AI Overviews and AI Mode, and reports scores with confidence ranges. Weekly 0-100 industry benchmark (RQ) and an AI agent for fixes.
+- [Relevant.ai](https://www.gorelevant.ai/) - The industry leaderboard for AI answers, and the agent that moves you up it. Asks every prompt many times, in many phrasings, across ChatGPT, Gemini, Perplexity, Claude and Google AI Overviews, reports scores with confidence ranges, and ranks whole industries weekly on RQ (Relevant Quotient).
 
 ### Enterprise SEO Platforms with GEO Features
 
