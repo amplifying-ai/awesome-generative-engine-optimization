@@ -89,6 +89,7 @@ Purpose-built platforms for AI search optimization, monitoring, and brand visibi
 - [ZipTie](https://ziptie.ai/) - Brand visibility monitoring across generative AI platforms with detailed breakdowns.
 - [Knowatoa](https://knowatoa.com/) - AI search analytics platform tracking brand mentions across ChatGPT, Claude, and Perplexity.
 - [Daydream](https://www.withdaydream.com/) - AI visibility optimization platform with focus on content discoverability.
+- [Relevant.ai](https://www.gorelevant.ai/) - AI visibility platform built on repeated sampling: asks each buyer question many times, in many phrasings, across ChatGPT, Gemini, Perplexity, Claude, AI Overviews and AI Mode, and reports scores with confidence ranges. Weekly 0-100 industry benchmark (RQ) and an AI agent for fixes.
 
 ### Enterprise SEO Platforms with GEO Features
 
@@ -110,6 +111,7 @@ Major SEO platforms that have added AI search optimization capabilities:
 #### llms.txt Generators
 - [Apify Generator](https://apify.com/jakub.kopecky/llmstxt-generator) - Scraping-based generator.
 - [llmstxtgenerator.org](https://llmstxtgenerator.org/) - Web-based generator.
+- [Relevant llms.txt Builder](https://www.gorelevant.ai/geo-tools/llms-txt-generator) - Free web-based generator, no sign-up.
 - [WordLift Generator](https://wordlift.io/generate-llms-txt/) - WordPress integration.
 
 
@@ -307,6 +309,8 @@ These platforms are frequently cited by AI engines - building presence here impr
 - [SEMrush AI Overviews Study 2025](https://www.semrush.com/blog/semrush-ai-overviews-study/) - 10M keyword analysis, 13.14% of queries triggered AI Overviews in March 2025 (up from 6.49% in January).
 - [41M AI Search Results Analysis](https://seomator.com/blog/ai-search-optimization-insights) - Brighton SEO 2025 study across ChatGPT, Google AI Overviews, Perplexity, and Microsoft Copilot.
 - [AI Search Visibility Leaders by Industry](https://www.seoclarity.net/blog/ai-search-visibility-leaders) - Sector breakdown.
+- [How Often AI Answers Change](https://www.gorelevant.ai/research/how-often-ai-answers-change) - ChatGPT names a different brand first about 1 in 3 times, even within the same day, and how to tell noise from a real drop.
+- [Named but Not Cited](https://www.gorelevant.ai/research/named-not-cited) - Across nine industries tracked in India, about 8 in 10 AI answers that name a brand don't cite the brand's own website.
 - [AI Citation Failure Study](https://www.niemanlab.org/2025/03/ai-search-engines-fail-to-produce-accurate-citations-in-over-60-of-tests-according-to-new-tow-center-study/) - 60% failure rate analysis.
 - [ChatGPT Search: 80M Clickstream Analysis](https://www.semrush.com/blog/chatgpt-search-insights/) - User behavior insights.
 - [75K Brand Analysis: AI Overview Ranking Factors](https://ahrefs.com/blog/ai-overview-brand-correlation/) - Large-scale correlation study showing 95% of AI citation behavior unexplained by traditional traffic metrics.
