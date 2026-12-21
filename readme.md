@@ -64,6 +64,7 @@
 - [115% Visibility - Geneva Worldwide](https://boulderseomarketing.com/seo-case-studies/how-this-translation-transcription-and-interpretation-company-dominated-ai-overviews/) - AI Overviews domination.
 - [7× Growth - Ramp Fintech](https://www.tryprofound.com/case-studies/ramp) - 3.2% to 22.2% visibility.
 - [How to Appear in Generative AI Searches](https://github.com/amplifying-ai/awesome-generative-engine-optimization/blob/42a04a67b77bcb4df6152a2151ed32b148530ee9/presentations/Exposure%20Ninja%20How%20to%20Appear%20in%20Generative%20AI%20Searches.pdf) - Exposure Ninja presentation.
+- [AI-readiness of 401 Websites, Before and After](https://doi.org/10.5281/zenodo.25449765) - 399 home pages audited twice: 70 scored higher, 302 the same, 27 lower. *Not peer reviewed or randomly sampled; published by the maker of the audit tool used.*
 
 
 ## Tools & Software
