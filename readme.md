@@ -73,6 +73,7 @@
 Purpose-built platforms for AI search optimization, monitoring, and brand visibility:
 
 - [AthenaHQ](https://www.athenahq.ai/) - Y Combinator-backed. Founded by ex-Google Search and DeepMind leaders. Unified GEO scoring. Claims 70+ customers with 10× AI traffic increases.
+- [Bellwether by Chargezen](https://chargezen.com/bellwether) - Full-stack AEO & consensus intelligence platform tracking 8 engines (ChatGPT, Claude on all tiers, Perplexity, Gemini, Google AI Mode, AI Overviews, Bing Copilot, Meta AI). Free instant audit at [chargezen.com/bellwether/report](https://chargezen.com/bellwether/report), $19 7-day teaser (5,000 managed Finn credits), $99/mo Own Keys / BYOK (0 Finn credits/run on ChatGPT, Claude, Perplexity, Gemini), $199/mo Managed Pro (MCP/API), $349/mo Agency Unlimited. Includes Cloudflare/Edge AI bot logs, GSC/GA4 fusion, and pre-send verified Citation Outreach Radar.
 - [Bluefish AI](https://bluefishai.com/) - $5M funded. Specializes in brand safety and source attribution. "Source graph" showing how Wikipedia, forums, PDFs influence outputs. AI ad campaigns.
 - [GeckoCheck](https://geckocheck.com/) - Platform that helps merchants and brands optimize visibility, dominate AIsearch results, and deliver answers to billions of daily shoppers.
 - [GenRank](https://genrank.io/) - Timeline visualization and competitor benchmarking for AI visibility trends.
