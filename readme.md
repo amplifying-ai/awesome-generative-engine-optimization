@@ -103,6 +103,10 @@ Major SEO platforms that have added AI search optimization capabilities:
 
 ### Utilities & Generators
 
+#### AI Search Readiness Scanners
+
+- [CrawlPass](https://crawlpass-eta.vercel.app/) - Free AI Search Readiness scanner: 30 checks covering robots.txt rules for six AI search crawlers, a live edge test with real crawler user agents, llms.txt validity, JSON-LD, server-rendered text, and discovery. Generates llms.txt, a split robots.txt policy, and JSON-LD. Open source (MIT).
+
 #### Open Source Data / Evals
 - [AI Product Bench](https://github.com/amplifying-ai/ai-product-bench) - Benchmark for AI product visibility.
 - [GEO/AEO Tracker](https://github.com/danishashko/geo-aeo-tracker) - Open-source, local-first AI visibility dashboard. Track brand mentions across ChatGPT, Perplexity, Gemini, Copilot, Google AI Overview, and Grok. BYOK, self-hosted, $0/month, with visibility scoring, citation analysis, and competitor battlecards.
