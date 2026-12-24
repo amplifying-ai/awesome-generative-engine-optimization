@@ -352,6 +352,7 @@ Agencies offering dedicated generative engine optimization services:
 - [Awesome-GEO by DavidHuji](https://github.com/DavidHuji/Awesome-GEO) - Research-focused GEO paper collection.
 - [Awesome SEO](https://github.com/teles/awesome-seo) - Traditional SEO resources that complement GEO strategies.
 - [Awesome AI GTM](https://github.com/ong/awesome-ai-gtm) - AI-powered Go-To-Market tools, including an AI Visibility & GEO section.
+- [Awesome Local AI Visibility](https://github.com/Zohaib-mzb/awesome-local-ai-visibility) - GEO for local and small businesses: Google Business Profile, Bing Places, Ask Maps, AI crawlers, plus robots.txt, schema and llms.txt templates.
 
 ## Footnotes
 
