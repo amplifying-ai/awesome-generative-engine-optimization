@@ -111,6 +111,7 @@ Major SEO platforms that have added AI search optimization capabilities:
 - [Apify Generator](https://apify.com/jakub.kopecky/llmstxt-generator) - Scraping-based generator.
 - [llmstxtgenerator.org](https://llmstxtgenerator.org/) - Web-based generator.
 - [WordLift Generator](https://wordlift.io/generate-llms-txt/) - WordPress integration.
+- [SEO, GEO & AEO Audit](https://apify.com/0xnut6/apify-ai-readiness-geo-auditor) - Apify Actor that checks a site's robots.txt rules for AI crawlers, llms.txt presence and validity, and structured data, and reports AI search readiness issues.
 
 
 
