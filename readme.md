@@ -226,6 +226,8 @@ McKinsey projects agentic commerce will reach $3-5 trillion by 2030. Major playe
 - [Guide to LLM Tracking Tools](https://nicklafferty.com/blog/llm-tracking-tools/) - Comprehensive platform comparison and evaluation criteria.
 - [LLM Tracking Tools Overview](https://nightwatch.io/blog/llm-tracking-tools/) - Feature comparison across major tracking platforms.
 - [AI Search Visibility Tools Directory](https://www.rankability.com/blog/best-ai-search-visibility-tracking-tools/) - Comprehensive directory of tracking tools.
+- [BEOX](https://beox.kr/) - Korean & global AI search visibility tracker measuring Brand Mention Rate and Own-Domain URL Citation Rate across ChatGPT, Gemini, Perplexity, Claude, Google AI Overviews, and Naver AI Briefing (free 30s technical audit & 20-prompt snapshot).
+
 
 
 
