@@ -292,6 +292,7 @@ These platforms are frequently cited by AI engines - building presence here impr
 - [BrightonSEO](https://brightonseo.com/) - September 23-24, 2025 (San Diego) and October 23-24, 2025 (Brighton, UK). Features AI for SEO, content creation, and technical optimization tracks.
 - [Chiang Mai SEO Conference](https://www.cmseo.org/) - Global gathering with deep dives into technical SEO, paid media, and AI-driven search.
 - [Search 'n Stuff Antalya](https://searchnstuff.org/) - Global Digital Marketing Conference featuring 45+ international speakers on SEO, analytics, and AI-driven marketing.
+- [SERP AI](https://neocortexai.in/serp-ai) - Chrome extension to analyze Google Search Results (SERPs) with AI, track keyword rankings, and audit content gaps for SEO and GEO.
 
 
 
