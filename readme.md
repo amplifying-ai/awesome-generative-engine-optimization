@@ -199,6 +199,7 @@ UCP is an open-source protocol co-developed with Shopify, and endorsed by 20+ pa
 - [Introducing Shopping Research in ChatGPT](https://openai.com/index/chatgpt-shopping-research/) - ChatGPT's shopping research feature powered by GPT-5 mini.
 - [Instant Checkout for Merchants](https://chatgpt.com/merchants/) - Merchant integration guide for ChatGPT commerce.
 - [ChatGPT Shopping Research Feature](https://www.retaildive.com/news/openai-launches-chatgpt-shopping-research-feature/806656/) - Retail Dive coverage.
+- [WareRushAI MCP Server](https://warerushai.com/guide/developers/mcp-connector) - Official OAuth 2.1 Model Context Protocol server (`com.warerushai/warerushai`) giving AI assistants live access to multi-channel inventory, orders, and fulfillment.
 - [OpenAI Shopping Tool Announcement](https://www.cnbc.com/2025/11/24/openai-announces-shopping-research-tool-in-latest-e-commerce-push.html) - CNBC analysis.
 
 OpenAI's Agentic Commerce Protocol, built in partnership with Stripe, powers Instant Checkout in ChatGPT. Launched September 2025 for Plus, Pro, and free users in the US. Partners include Etsy, Shopify, Walmart, and Target. Product results are organic and unsponsored. Merchants pay a small fee on completed purchases.
